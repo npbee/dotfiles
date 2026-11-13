@@ -4,14 +4,14 @@ font-size = 16.0
 
 keybind = cmd+shift+w=close_surface
 
-foreground = #FBEFC0
+foreground = #F4EBCA
 background = #353331
 
-cursor-color = #FBEFC0
+cursor-color = #F4EBCA
 cursor-text = #353331
 
 selection-foreground = #353331
-selection-background = #FBEFC0
+selection-background = #F4EBCA
 
 #: black
 
