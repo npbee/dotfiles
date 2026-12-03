@@ -6,8 +6,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "opus[1m]",
-  "outputStyle": "Concise",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -42,6 +41,7 @@
     "pyright-lsp@claude-plugins-official": true,
     "typescript-lsp@claude-plugins-official": true
   },
+  "outputStyle": "Concise",
   "effortLevel": "high",
   "modelSettings": {
     "claude-opus-5": {
