@@ -8,7 +8,8 @@ fraction=${1:?usage: terminal-width.sh <fraction, e.g. 0.75>}
 
 id=$(aerospace list-windows --all --json --format '%{window-id}%{app-bundle-id}' \
   | jq -r 'first(.[] | select(."app-bundle-id"
-      | . == "net.kovidgoyal.kitty" or . == "com.mitchellh.ghostty")
+      | . == "net.kovidgoyal.kitty" or . == "com.mitchellh.ghostty"
+        or . == "com.superlogical.rex")
     | ."window-id") // empty')
 [ -n "$id" ] || exit 0
 

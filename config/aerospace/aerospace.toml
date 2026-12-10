@@ -225,6 +225,10 @@ if.app-id = 'com.mitchellh.ghostty'
 run = ['layout tiling', 'move-node-to-workspace C']
 
 [[on-window-detected]]
+if.app-id = 'com.superlogical.rex'
+run = ['layout tiling', 'move-node-to-workspace C']
+
+[[on-window-detected]]
 if.app-id = 'com.google.Chrome'
 run = 'move-node-to-workspace C'
 
